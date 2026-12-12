@@ -55,15 +55,16 @@ más en formatos ultrapanorámicos. Por ahora el mod no toca nada de esto; está
 
 ## Versiones de las tiendas
 
-El objetivo es que funcione con las versiones de **Steam** y de **GOG**. Por ahora solo está probado con la de Steam.
-La de GOG suele traer el mismo juego, pero su ejecutable no tiene por qué ser idéntico, así que está pendiente de
-comprobar.
+Estos mods están pensados sobre todo para las versiones de **Steam** y de **GOG**, pero LEGO Jurassic World no se
+vende en GOG: en PC su versión principal es la de Steam. Si lo tienes de otra tienda, como Epic Games Store, mira más
+abajo. Por ahora solo está probado con la versión de Steam.
 
-Para que eso no sea un problema, el mod **no usa posiciones fijas del ejecutable**: al arrancar busca el código que
-tiene que corregir por su forma (su "huella" de bytes) y lo parchea esté donde esté. Si la huella no aparece, no toca
-nada y el registro lo indica.
+Aun así, el mod **no usa posiciones fijas del ejecutable**: al arrancar busca el código que tiene que corregir por su
+forma (su "huella" de bytes) y lo parchea esté donde esté. Si la huella no aparece, no toca nada y el registro lo
+indica. Por eso debería funcionar con cualquier otra versión (de otra tienda o de otra actualización), siempre que el
+código que corrige sea el mismo.
 
-Para cualquier otra versión, el código está abierto: las direcciones y cómo se encontró cada una están en
+Si no es así, el código está abierto: las direcciones y cómo se encontró cada una están en
 [docs/RESEARCH.md](docs/RESEARCH.md) (en inglés), así que se puede adaptar, a mano o con ayuda de una IA.
 
 ## Instalación
