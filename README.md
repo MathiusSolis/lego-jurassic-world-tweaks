@@ -51,6 +51,8 @@ on ultrawide formats. For now the mod does not touch any of this; fixing it is p
 ## Coming later
 
 - Fix the details that break on wide and ultrawide screens.
+- A **camera field-of-view (FOV)** setting, like the one in
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): useful on wide screens, where the view can feel too tight.
 
 ## Store versions
 

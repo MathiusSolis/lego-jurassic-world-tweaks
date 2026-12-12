@@ -50,6 +50,9 @@ más en formatos ultrapanorámicos. Por ahora el mod no toca nada de esto; está
 ## Próximamente
 
 - Corregir los detalles que fallan en pantallas panorámicas y ultrapanorámicas.
+- Un ajuste del **campo de visión (FOV)** de la cámara, como el de
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): útil en pantallas panorámicas, donde la vista puede
+  sentirse demasiado cerrada.
 
 ## Versiones de las tiendas
 
