@@ -56,9 +56,7 @@ on ultrawide formats. For now the mod does not touch any of this; fixing it is p
 
 ## Store versions
 
-These mods are meant mainly for the **Steam** and **GOG** versions, but LEGO Jurassic World is not sold on GOG: on PC
-its main version is the Steam one. If you have it from another store, such as the Epic Games Store, see below. For now
-it has only been tested with the Steam version.
+It has only been tested with the **Steam** version. Versions from other stores have not been tested.
 
 Even so, the mod **does not use fixed positions in the executable**: at start-up it looks for the code it has to fix
 by its shape (its byte "fingerprint") and patches it wherever it is. If the fingerprint is not found, it changes
