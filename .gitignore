@@ -1,0 +1,6 @@
+LegoJurassicWorldTweaks.asi
+LegoJurassicWorldTweaks.log
+LegoJurassicWorldTweaks-cache/
+build/
+dist/
+*.exe
