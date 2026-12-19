@@ -18,7 +18,19 @@ screens.
 
 ## What it fixes
 
-### Hitches when changing areas in the hub
+### Stuttering
+
+> [!NOTE]
+> **The hitches have nothing to do with the frame rate itself**, but with how the game works inside: its frame limiter
+> lowers its target while something loads. That is what the mod fixes. In this game the drop is to 60 fps, so if you
+> play at 60 you do not notice it; above that it happens at any rate, be it 75, 200 or 400, and the higher the rate,
+> the more you notice it.
+>
+> Tested between 60 and 120 fps. At higher rates it should work just the same, as long as the game supports them: we
+> know of no documented limit, and if some very high rate causes problems, that will depend on the game and not on
+> this fix.
+
+#### Hitches when changing areas in the hub
 
 Every time you cross from one area of the hub to another, the game loads the new area in the background. The problem
 is in the game's own frame limiter: **while something is loading, it caps the game at 60 fps**. So if you play above
@@ -28,8 +40,7 @@ the higher your frame rate, the more you notice it: at 120, for example, it drop
 lego-jurassic-world-tweaks makes the limiter keep its target while loading. Loading works just the same; the game
 simply no longer slows down meanwhile.
 
-The fix does not depend on the frame rate: it should work just the same at any rate the game supports. It was tested
-in the hub at 120 fps: crossing between areas is smooth.
+Tested in the hub at 120 fps: crossing between areas is smooth.
 
 ## Tip for Linux / Steam Deck: one-time hitches
 

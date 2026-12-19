@@ -17,7 +17,18 @@ pantallas panorámicas.
 
 ## Qué corrige
 
-### Tirones al cambiar de zona en el hub
+### Tirones (stuttering)
+
+> [!NOTE]
+> **Los tirones no tienen que ver con la tasa de FPS en sí**, sino con cómo trabaja el juego por dentro: su limitador
+> de FPS baja el objetivo mientras se carga algo. Eso es lo que corrige el mod. En este juego la caída es a 60 FPS,
+> así que jugando a 60 no se nota; por encima de eso ocurre a cualquier tasa, sea 75, 200 o 400, y mientras más alta,
+> más se nota.
+>
+> Probado entre 60 y 120 FPS. A tasas mayores debería funcionar igual, siempre que el juego las soporte: no conocemos
+> un límite documentado, y si alguna tasa muy alta da problemas, dependerá del juego y no de esta corrección.
+
+#### Tirones al cambiar de zona en el hub
 
 Cada vez que cruzas de una zona del hub a otra, el juego carga la zona nueva en segundo plano. El problema está en el
 limitador de FPS del propio juego: **mientras se está cargando algo, limita el juego a 60 FPS**. Así que, si juegas
@@ -27,8 +38,7 @@ tirón, y mientras más alta sea tu tasa de FPS, más se nota: a 120, por ejempl
 lego-jurassic-world-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual;
 solo que el juego ya no se frena mientras tanto.
 
-La corrección no depende de la tasa de FPS: debería funcionar igual a cualquiera que el juego soporte. Se probó en el
-hub a 120 FPS: los cruces entre zonas son fluidos.
+Probado en el hub a 120 FPS: los cruces entre zonas son fluidos.
 
 ## Consejo para Linux / Steam Deck: tirones de una sola vez
 
