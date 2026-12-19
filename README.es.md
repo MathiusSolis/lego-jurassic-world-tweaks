@@ -20,13 +20,15 @@ pantallas panorámicas.
 ### Tirones al cambiar de zona en el hub
 
 Cada vez que cruzas de una zona del hub a otra, el juego carga la zona nueva en segundo plano. El problema está en el
-limitador de FPS del propio juego: **mientras se está cargando algo, limita el juego a 60 FPS**. Así que, si juegas a
-120 FPS, en cada cruce el juego cae a 60 durante unos segundos y luego vuelve a subir. Eso se siente como un tirón.
+limitador de FPS del propio juego: **mientras se está cargando algo, limita el juego a 60 FPS**. Así que, si juegas
+por encima de eso, en cada cruce el juego cae a 60 durante unos segundos y luego vuelve a subir. Eso se siente como un
+tirón, y mientras más alta sea tu tasa de FPS, más se nota: a 120, por ejemplo, cae a la mitad.
 
 lego-jurassic-world-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual;
 solo que el juego ya no se frena mientras tanto.
 
-Probado en el hub a 120 FPS: los cruces entre zonas son fluidos.
+La corrección no depende de la tasa de FPS: debería funcionar igual a cualquiera que el juego soporte. Se probó en el
+hub a 120 FPS: los cruces entre zonas son fluidos.
 
 ## Consejo para Linux / Steam Deck: tirones de una sola vez
 
